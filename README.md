@@ -46,9 +46,9 @@
 **Claude Code:**
 ```bash
 # 方式一:克隆到 skills 目录
-git clone https://github.com/<you>/ai-title-trio ~/.claude/skills/ai-title-trio
+git clone https://github.com/a77ming/ai-title-trio ~/.claude/skills/ai-title-trio
 # 方式二:用 skills 包管理器
-npx skills add <you>/ai-title-trio
+npx skills add a77ming/ai-title-trio
 ```
 
 **Codex / 其他 agent:** 把本仓库作为目录,让 agent 读 `SKILL.md` 即可。
