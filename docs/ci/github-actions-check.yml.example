@@ -1,0 +1,17 @@
+# 启用 CI:把本文件复制到 .github/workflows/check.yml
+#   cp docs/ci/github-actions-check.yml.example .github/workflows/check.yml
+# (推送 workflow 文件需要带 `workflow` scope 的 token:gh auth refresh -s workflow)
+name: check-golden
+on: [push, pull_request]
+jobs:
+  golden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: 三家标题串味 + 事实越界回归校验
+        run: python3 scripts/check_golden.py
+      - name: render_prompt smoke test
+        run: python3 scripts/render_prompt.py '测试素材:某模型发布' > /tmp/demo-prompt.txt && test -s /tmp/demo-prompt.txt
