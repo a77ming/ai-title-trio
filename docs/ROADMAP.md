@@ -4,11 +4,13 @@
 - ✅ 三家(量子位/机器之心/新智元)风格规则,数据支撑
 - ✅ 爆款 README + 数据可信链 + 10 golden 案例
 - ✅ 社区扩展协议(Style Adapter)
+- ✅ `scripts/check_golden.py`:串味 + 事实边界(高危词白名单)回归校验
+- ✅ `examples/minimal.md`:一分钟试跑
+- ✅ 数据复现包:抓取脚本 + fixture + 统计快照
 
 ## 近期(v0.3)
-- [ ] `scripts/check_golden.py`:校验 golden 输出格式、禁用串味词、事实边界词、三家长度/标点差异
-- [ ] 最小试跑样例 `examples/minimal.md`:复制一段素材即可看到期望输出
 - [ ] 英文 README(扩大受众)
+- [ ] issue / PR 模板,一个"新增第4家媒体"示例 PR
 
 ## 中期(v0.4+)
 - [ ] 扩到 6 家:晚点 LatePost / APPSO / 36氪AI(社区 PR)
