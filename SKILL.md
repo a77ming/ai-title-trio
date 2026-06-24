@@ -4,8 +4,9 @@ description: |
   把一篇文章、一个事件或一条素材,一键改写成「量子位 / 机器之心 / 新智元」三大 AI 媒体风格的标题,各给主推+备选,方便三选一。当用户想要"三大号风格标题""量子位/机器之心/新智元三个版本""AI三大顶流标题""同一个事件三种改写""帮我起个AI爆款标题(要对比几家风格)"时使用。基于三家历史标题语料蒸馏出的风格规则,不捏造事实。
 metadata:
   author: ming
-  data_source: "量子位官网5739条(2024-2026) + 机器之心AIHub 639条(2020-2024) + 新智元(复用 qiaomu-xinzhiyuan-title)"
-  corpus_dir: /Users/ming/title-distill
+  version: "0.2"
+  data_source: "量子位 5737 条(2024-2026,官网,去重后) + 机器之心 639 条(2020-2024,AIHub,带阅读量) + 新智元(风格复用 qiaomu-xinzhiyuan-title)"
+  provenance: docs/DATA-PROVENANCE.md
 ---
 
 # AI 三大顶流标题（Title Trio）
