@@ -3,9 +3,19 @@
 遵循 [语义化版本](https://semver.org/lang/zh-CN/) 的精神(标题风格框架,版本反映规则与资产的成熟度)。
 
 ## [Unreleased]
-- demo / test harness(`scripts/check_golden.py`、最小试跑样例)
 - 英文 README
-- 更多 golden 场景
+- 更多 golden 场景 / 扩到第 4 家媒体
+
+## [0.3] - 2026-06
+### Added
+- `scripts/check_golden.py` 升级为**事实边界评测器**:高危词(登顶/屠榜/网友…)需案例 `allow` 白名单授权
+- 数据复现包:`scripts/fetch_qbitai.py`、`scripts/fetch_jiqizhixin_kuxai.py`、`fixtures/` 样本 + `STATS-SNAPSHOT.txt`
+- `scripts/render_prompt.py`:没装 skill 也能把 prompt 喂任意 LLM
+- GitHub Actions CI(`.github/workflows/check.yml`,含 render smoke test)
+- issue / PR 模板、`.gitignore`
+### Fixed
+- 修 `examples/minimal.md` 与 README Hero 的"登顶/屠榜"事实越界
+- 修 `STYLE-DATA.md` 失效文件引用;`DATA-PROVENANCE.md` 补完整复现步骤
 
 ## [0.2] - 2026-06
 ### Added

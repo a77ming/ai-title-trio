@@ -2,7 +2,7 @@
 """从 kuxai.com (AIHub) 抓某个号的全部收录文章 —— 走破解的后端 API。
 接口: https://api.kuxai.com/api/v1/kol/articles?kolId=N&pageNumber=P  (每页20,无需登录)
 亮点: 带 stat_view 阅读数 / stat_approve 点赞,可直接筛真爆款。
-用法: python3 fetch_kuxai.py <kolId> <名字slug>
+用法: python3 scripts/fetch_jiqizhixin_kuxai.py 100 jiqizhixin   # 机器之心 kolId=100,量子位=102
 输出: kuxai_<slug>.jsonl(全字段) + kuxai_<slug>.txt(纯标题) + kuxai_<slug>_byviews.tsv(按阅读排序)
 """
 import json, time, sys, urllib.request, os, ssl

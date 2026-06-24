@@ -50,7 +50,7 @@ python3 scripts/analyze_titles.py fixtures/jiqizhixin_sample.txt 机器之心样
 #     且与全量结论同向(量子位感叹号 ~33% ≫ 机器之心 ~3%),证明风格差异不是抽样偶然。
 ```
 
-`fixtures/` 只放少量演示样本(不分发全量原文);`STATS-SNAPSHOT.txt` 是样本统计快照,供离线复核。
+`fixtures/` 只放少量演示样本(不分发全量原文);`STATS-SNAPSHOT.txt` 是样本统计快照,供离线复核。抓取脚本生成的全量文件(`*_titles.*`、`kuxai_*.*`)已被 `.gitignore` 忽略,复现者运行后不会误把全量原文提交进仓库。
 
 ## 三、口径一致性对照
 

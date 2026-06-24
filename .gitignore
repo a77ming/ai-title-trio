@@ -1,0 +1,10 @@
+# 抓取脚本生成的全量语料,不提交(只在 fixtures/ 放少量样本)
+*_titles.txt
+*_titles.jsonl
+kuxai_*.jsonl
+kuxai_*.txt
+kuxai_*_byviews.tsv
+data/generated/
+__pycache__/
+*.pyc
+.DS_Store
