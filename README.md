@@ -63,6 +63,7 @@ npx skills add <you>/ai-title-trio
 
 - 👉 **一分钟试跑**:[`examples/minimal.md`](examples/minimal.md)(复制一行即可看到期望输出)
 - 📚 **10 个标杆案例**:[`examples/golden/`](examples/golden/)(论文开源、大厂发布、融资、翻车、低信息、敏感题材……)
+- 🧩 **没装 skill 也能用**:`python3 scripts/render_prompt.py "你的素材"`,把输出的 prompt 复制到任意 LLM(ChatGPT/Claude/…)即可得到三家标题。
 
 ## 📊 数据与方法
 
