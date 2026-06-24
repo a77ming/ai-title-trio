@@ -36,6 +36,22 @@
 python3 scripts/analyze_titles.py <titles.txt> <媒体名>
 ```
 
+## 二之二、如何完整复现(从抓取到统计)
+
+```bash
+# 1. 重新抓取(可选,得到全量语料)
+python3 scripts/fetch_qbitai.py            # 量子位 → qbitai_titles.txt
+python3 scripts/fetch_jiqizhixin_kuxai.py 100 jiqizhixin   # 机器之心 → kuxai_jiqizhixin.txt
+
+# 2. 用仓库自带的小样本复核统计口径(无需联网)
+python3 scripts/analyze_titles.py fixtures/qbitai_sample.txt 量子位样本
+python3 scripts/analyze_titles.py fixtures/jiqizhixin_sample.txt 机器之心样本
+#   → 样本上的占比应与 fixtures/STATS-SNAPSHOT.txt 一致,
+#     且与全量结论同向(量子位感叹号 ~33% ≫ 机器之心 ~3%),证明风格差异不是抽样偶然。
+```
+
+`fixtures/` 只放少量演示样本(不分发全量原文);`STATS-SNAPSHOT.txt` 是样本统计快照,供离线复核。
+
 ## 三、口径一致性对照
 
 | 数字 | 含义 |

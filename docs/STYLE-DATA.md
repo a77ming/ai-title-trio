@@ -95,7 +95,7 @@
 
 ## 五、机器之心 DNA(AIHub 收录 639 条,2020~2024,带阅读量)
 
-> 数据来源:kuxai.com(AIHub)逆向接口 `https://api.kuxai.com/api/v1/kol/articles?kolId=100`,直连零风险,且**带 stat_view 阅读数**。脚本见 `fetch_kuxai.py`,语料 `kuxai_jiqizhixin.txt` / 按阅读排序 `kuxai_jiqizhixin_byviews.tsv`。
+> 数据来源:kuxai.com(AIHub)收录接口 `https://api.kuxai.com/api/v1/kol/articles?kolId=100`,直连零风险,且**带 stat_view 阅读数**。抓取脚本见 `scripts/fetch_jiqizhixin_kuxai.py`,演示样本 `fixtures/jiqizhixin_sample.txt`,统计快照 `fixtures/STATS-SNAPSHOT.txt`。
 
 | 特征 | 占比 | 对比量子位 |
 |---|---|---|
